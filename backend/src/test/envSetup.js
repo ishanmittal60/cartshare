@@ -1,0 +1,10 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = process.env.PORT || '0';
+process.env.CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
+process.env.MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/cartshare-test';
+process.env.JWT_SECRETS = process.env.JWT_SECRETS || 'test-secret-primary,test-secret-legacy';
+process.env.JWT_EXPIRY = process.env.JWT_EXPIRY || '1h';
+process.env.RATE_LIMIT_WINDOW_MS = process.env.RATE_LIMIT_WINDOW_MS || '60000';
+process.env.RATE_LIMIT_MAX = process.env.RATE_LIMIT_MAX || '100';
+process.env.REQUEST_TIMEOUT_MS = process.env.REQUEST_TIMEOUT_MS || '5000';
+process.env.LOG_LEVEL = process.env.LOG_LEVEL || 'silent';
